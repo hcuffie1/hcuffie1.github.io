@@ -424,13 +424,27 @@
           </div>
         </a>
 
-        <a href="https://github.com/hcuffie1/sideprojects"
-           target="_blank"
-           class="project-card bg-zinc-800/50 border border-dashed border-zinc-700 rounded-2xl p-8 block flex flex-col items-center justify-center text-center">
-          <span class="text-4xl mb-4">🚧</span>
-          <h3 class="text-lg font-semibold text-zinc-400">More coming soon</h3>
-          <p class="text-zinc-500 text-sm mt-2">SHAP interpretability toolkit, MarketplaceCI causal pricing study, and LTV modeling in progress</p>
-        </a>
+        <article id="little-world-project" aria-labelledby="little-world-title"
+                 class="project-card bg-zinc-800 rounded-2xl p-8 border border-transparent flex flex-col">
+          <div class="flex items-center gap-3 mb-4">
+            <i class="fas fa-eye text-2xl text-blue-400" aria-hidden="true"></i>
+            <h3 id="little-world-title" class="text-xl font-semibold text-zinc-100">Little World</h3>
+          </div>
+          <p class="text-zinc-400 text-sm mb-4">Becoming a dad made me wonder how the world looks to a baby. Little World turns that curiosity into a mobile web app: compare your camera or a photo with an age-dependent illustration of developing vision, including corrected age for babies born early. Images stay on your device. Transparent model assumptions, careful camera cleanup, bounded photo handling, and automated regression tests make the engineering part of the story.</p>
+          <p class="text-zinc-400 text-xs mb-6">Educational approximation, not a clinically validated simulation or vision test.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="px-3 py-1 bg-zinc-700 rounded-full text-xs">JavaScript</span>
+            <span class="px-3 py-1 bg-zinc-700 rounded-full text-xs">Canvas</span>
+            <span class="px-3 py-1 bg-zinc-700 rounded-full text-xs">Privacy by Design</span>
+            <span class="px-3 py-1 bg-zinc-700 rounded-full text-xs">Model Transparency</span>
+          </div>
+          <div class="mt-auto flex flex-wrap gap-4 text-sm font-medium">
+            <a href="https://hcuffie1.github.io/little-world/" target="_blank" rel="noopener noreferrer"
+               class="px-4 py-2 bg-blue-600 hover:bg-blue-700 rounded-lg transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-400">Try Little World <i class="fas fa-arrow-up-right-from-square ml-1" aria-hidden="true"></i></a>
+            <a href="https://github.com/hcuffie1/little-world" target="_blank" rel="noopener noreferrer"
+               class="px-4 py-2 border border-zinc-600 hover:border-blue-400 rounded-lg transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-400"><i class="fab fa-github mr-1" aria-hidden="true"></i> Source &amp; model notes</a>
+          </div>
+        </article>
 
       </div>
     </div>
