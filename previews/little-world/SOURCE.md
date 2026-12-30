@@ -1,4 +1,4 @@
-Preview snapshot of https://github.com/hcuffie1/little-world/tree/2a92cd57b18f40a354bf68f9a89fd4f284e317e8/dist
+Preview snapshot of https://github.com/hcuffie1/little-world/tree/676a46f500e19a28f66865ea450c9d5a555dcfe6/dist
 
 Branch: design/viewfinder-first
 
